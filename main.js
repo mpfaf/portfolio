@@ -17,19 +17,22 @@
     cases.innerHTML = (window.FEATURED || [])
       .map(
         (p) => `
-      <article class="case">
-        <a class="case__shot" href="${esc(p.url)}" target="_blank" rel="noopener">
+      <article class="card">
+        <a class="card__shot" href="${esc(p.url)}" target="_blank" rel="noopener">
           <img src="${esc(p.img)}" alt="Screenshot: ${esc(p.shop)}" loading="lazy" width="1200" height="750">
           <span class="visually-hidden">${esc(p.shop)} ansehen (öffnet neues Fenster)</span>
         </a>
-        <div class="case__text">
-          <p class="case__meta"><span class="case__shop">${esc(p.shop)}</span> · ${esc(p.kind)}</p>
+        <div class="card__body">
+          <p class="card__meta"><span class="card__shop">${esc(p.shop)}</span> · ${esc(p.kind)}</p>
           <h3>${esc(p.title)}</h3>
-          <dl class="case__steps">
-            <div><dt>Ausgangslage</dt><dd>${esc(p.situation)}</dd></div>
-            <div><dt>Umsetzung</dt><dd>${esc(p.work)}</dd></div>
-            <div><dt>Ergebnis</dt><dd>${esc(p.result)}</dd></div>
-          </dl>
+          <details class="card__more">
+            <summary>So lief das Projekt</summary>
+            <dl class="steps">
+              <div><dt>Ausgangslage</dt><dd>${esc(p.situation)}</dd></div>
+              <div><dt>Umsetzung</dt><dd>${esc(p.work)}</dd></div>
+              <div><dt>Ergebnis</dt><dd>${esc(p.result)}</dd></div>
+            </dl>
+          </details>
           ${p.url ? `<a class="more" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(host(p.url))} <span aria-hidden="true">↗</span></a>` : ""}
         </div>
       </article>`

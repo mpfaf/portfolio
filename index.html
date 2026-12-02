@@ -8,71 +8,85 @@
   <meta name="robots" content="noindex">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Archivo:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header class="top wrap">
-    <a class="top__name" href="#">Michelle Pfaffenrot</a>
-    <nav aria-label="Hauptnavigation">
-      <a href="#projekte">Projekte</a>
-      <a href="#ueber-mich">Über mich</a>
-      <a href="#werdegang">Werdegang</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
-  </header>
+  <div class="intro">
+    <header class="top wrap">
+      <a class="top__name" href="#">Michelle Pfaffenrot</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#projekte">Projekte</a>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#werdegang">Werdegang</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
 
-  <main>
-    <section class="hero wrap" aria-labelledby="name">
-      <div class="hero__text">
-        <h1 id="name" class="hero__name">Michelle<br>Pfaffenrot</h1>
-        <p class="hero__role">Wirtschaftsinformatikerin (B.Sc.) · Web &amp; E-Commerce</p>
-        <p class="hero__lede">Ich plane und baue Onlineshops, Produktkonfiguratoren und die Verbindungen dahinter: zu Lager, Logistik und Buchhaltung. Seit 2022 habe ich über 40 Kundenprojekte eigenverantwortlich umgesetzt.</p>
-        <dl class="hero__facts">
-          <div><dt>Offen für</dt><dd>Entwicklung, E-Commerce, Projektmanagement</dd></div>
-          <div><dt>Standort</dt><dd>Hannover</dd></div>
-        </dl>
-      </div>
+    <section class="hero wrap" aria-labelledby="hallo">
       <figure class="hero__photo" data-photo>
         <img src="foto.jpg" alt="Porträt von Michelle Pfaffenrot" width="600" height="800" data-optional>
       </figure>
-    </section>
-
-    <section class="section" id="projekte" aria-labelledby="projekte-titel">
-      <div class="wrap">
-        <header class="section__head">
-          <h2 id="projekte-titel">Ausgewählte Projekte</h2>
-          <p>Entstanden bei Visionz in Hildesheim, für Kunden aus Handel, Handwerk und Manufaktur.</p>
-        </header>
-        <div class="cases" id="cases"></div>
+      <div class="hero__text">
+        <h1 id="hallo">Hallo, ich bin Michelle.</h1>
+        <p class="hero__role">Wirtschaftsinformatikerin (B.Sc.) aus Hannover</p>
+        <p class="hero__lede">Ich plane und baue Onlineshops, Produktkonfiguratoren und die Verbindungen dahinter: zu Lager, Logistik und Buchhaltung. Seit 2022 habe ich über 40 Kundenprojekte eigenverantwortlich umgesetzt.</p>
+        <p class="hero__open"><span>Offen für</span> Entwicklung, E-Commerce und Projektmanagement</p>
+        <div class="hero__actions">
+          <a class="button" href="mailto:m.pfaf@icloud.com">Schreiben Sie mir</a>
+          <a class="hero__link" href="#projekte">Projekte ansehen</a>
+        </div>
       </div>
     </section>
+  </div>
 
-    <section class="section section--tight" aria-labelledby="weitere-titel">
+  <main>
+    <section class="section section--first" id="projekte" aria-labelledby="projekte-titel">
       <div class="wrap">
         <header class="section__head">
-          <h2 id="weitere-titel">Weitere Projekte</h2>
+          <h2 id="projekte-titel">Woran ich gearbeitet habe</h2>
+          <p>Entstanden bei Visionz in Hildesheim, für Kunden aus Handel, Handwerk und Manufaktur.</p>
         </header>
+        <div class="cards" id="cases"></div>
+
+        <h3 class="sub">Außerdem</h3>
         <ul class="list" id="list"></ul>
       </div>
     </section>
 
-    <section class="section" id="ueber-mich" aria-labelledby="ueber-titel">
+    <section class="section section--tint" id="ueber-mich" aria-labelledby="ueber-titel">
       <div class="wrap about">
-        <h2 id="ueber-titel">Über mich</h2>
         <div class="about__text">
+          <h2 id="ueber-titel">Über mich</h2>
           <p>Seit 2022 setze ich bei Visionz in Hildesheim Kundenprojekte im E-Commerce um, vom Praktikum über die Werkstudentenzeit bis zur festen Stelle. Dabei habe ich gelernt, ein Vorhaben selbstständig zu verantworten: verstehen, was ein Unternehmen braucht, eine Lösung entwerfen und sie bis zum Livegang bringen, in direkter Abstimmung mit der Geschäftsführung.</p>
           <p>Mein Studium der Wirtschaftsinformatik mit den Schwerpunkten ERP-Systeme, Software Engineering und Marketing hat mir beigebracht, Geschäftsprozesse und Technik zusammenzudenken. In meiner Bachelorarbeit (Note 1,0) habe ich untersucht, wie digitale Nudges Cross-Selling-Entscheidungen im E-Commerce beeinflussen und wo die Grenze zur Manipulation liegt.</p>
           <p>Als Nächstes suche ich eine Aufgabe, in der ich Projekte rund ums Web verantworte, ob in der Entwicklung, im E-Commerce oder im Projektmanagement.</p>
-          <p class="about__private">Zum Ausgleich mache ich Kickboxen. Und wenn es ruhiger sein darf, male ich.</p>
         </div>
-        <dl class="strengths">
-          <div><dt>Verantwortung</dt><dd>Über 40 Projekte von der Anfrage bis zum Livegang selbst gesteuert.</dd></div>
-          <div><dt>Prozesse</dt><dd>Shops an Warenwirtschaft, Logistik und Buchhaltung angebunden, Systemumstellungen begleitet.</dd></div>
-          <div><dt>Nutzerperspektive</dt><dd>UX/UI für Onlineshops, wissenschaftlich vertieft in der Bachelorarbeit.</dd></div>
-          <div><dt>Übersetzen</dt><dd>Anforderungen aus dem Fachbereich verstehen und technisch umsetzen.</dd></div>
-        </dl>
+
+        <div class="about__side">
+          <h3 class="sub sub--small">Was ich mitbringe</h3>
+          <dl class="strengths">
+            <div><dt>Verantwortung</dt><dd>Über 40 Projekte von der Anfrage bis zum Livegang selbst gesteuert.</dd></div>
+            <div><dt>Prozesse</dt><dd>Shops an Warenwirtschaft, Logistik und Buchhaltung angebunden, Systemumstellungen begleitet.</dd></div>
+            <div><dt>Nutzerperspektive</dt><dd>UX/UI für Onlineshops, wissenschaftlich vertieft in der Bachelorarbeit.</dd></div>
+            <div><dt>Übersetzen</dt><dd>Anforderungen aus dem Fachbereich verstehen und technisch umsetzen.</dd></div>
+          </dl>
+        </div>
+
+        <div class="offscreen">
+          <h3 class="sub sub--small">Abseits vom Bildschirm</h3>
+          <ul class="hobbies">
+            <li class="hobby hobby--kick">
+              <span class="hobby__name">Kickboxen</span>
+              <span class="hobby__text">Mein Ausgleich zum Schreibtisch.</span>
+            </li>
+            <li class="hobby hobby--paint">
+              <span class="hobby__name">Malen</span>
+              <span class="hobby__text">Wenn es ruhiger sein darf.</span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -119,7 +133,7 @@
       </div>
     </section>
 
-    <section class="section" id="kenntnisse" aria-labelledby="kenntnisse-titel">
+    <section class="section section--tint" id="kenntnisse" aria-labelledby="kenntnisse-titel">
       <div class="wrap">
         <header class="section__head">
           <h2 id="kenntnisse-titel">Kenntnisse</h2>
@@ -147,9 +161,10 @@
   </main>
 
   <footer class="contact" id="kontakt">
-    <div class="wrap">
-      <h2>Ich freue mich auf Ihre Nachricht.</h2>
-      <a class="contact__mail" href="mailto:m.pfaf@icloud.com">m.pfaf@icloud.com</a>
+    <div class="wrap contact__inner">
+      <h2>Lust auf ein Gespräch?</h2>
+      <p>Ich freue mich auf Ihre Nachricht.</p>
+      <a class="button button--light" href="mailto:m.pfaf@icloud.com">m.pfaf@icloud.com</a>
       <!-- Optional: LinkedIn ergänzen
       <a class="contact__link" href="https://www.linkedin.com/in/DEIN-PROFIL">LinkedIn</a> -->
       <p class="contact__note">© 2026 Michelle Pfaffenrot</p>
