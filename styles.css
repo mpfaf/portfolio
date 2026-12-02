@@ -413,6 +413,36 @@ a { color: inherit; }
   font-size: 0.9625rem;
 }
 
+/* Stärken */
+.strengths {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 2rem 2.5rem;
+}
+
+.strengths li {
+  padding-top: 1rem;
+  border-top: 2px solid var(--ink);
+}
+
+.strengths h3 {
+  margin: 0 0 0.5rem;
+  font-family: var(--display);
+  font-size: 1.2rem;
+  line-height: 1.25;
+  font-weight: 700;
+  font-variation-settings: "wdth" 108;
+}
+
+.strengths p {
+  margin: 0;
+  font-size: 0.9625rem;
+  color: var(--muted);
+}
+
 /* Werdegang */
 .timeline {
   list-style: none;
