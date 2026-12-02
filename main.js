@@ -16,7 +16,7 @@
   if (cases) {
     cases.innerHTML = (window.FEATURED || [])
       .map(
-        (p) => `
+        (p, i) => `
       <article class="card">
         <a class="card__shot" href="${esc(p.url)}" target="_blank" rel="noopener">
           <img src="${esc(p.img)}" alt="Screenshot: ${esc(p.shop)}" loading="lazy" width="1200" height="750">
@@ -25,19 +25,32 @@
         <div class="card__body">
           <p class="card__meta"><span class="card__shop">${esc(p.shop)}</span> · ${esc(p.kind)}</p>
           <h3>${esc(p.title)}</h3>
-          <details class="card__more">
-            <summary>So lief das Projekt</summary>
-            <dl class="steps">
-              <div><dt>Ausgangslage</dt><dd>${esc(p.situation)}</dd></div>
-              <div><dt>Umsetzung</dt><dd>${esc(p.work)}</dd></div>
-              <div><dt>Ergebnis</dt><dd>${esc(p.result)}</dd></div>
-            </dl>
-          </details>
+          <div class="card__more">
+            <button class="card__toggle" type="button" aria-expanded="false" aria-controls="ablauf-${i}">So lief das Projekt</button>
+            <div class="card__panel" id="ablauf-${i}">
+              <div class="card__panel-inner">
+                <dl class="steps">
+                  <div><dt>Ausgangslage</dt><dd>${esc(p.situation)}</dd></div>
+                  <div><dt>Umsetzung</dt><dd>${esc(p.work)}</dd></div>
+                  <div><dt>Ergebnis</dt><dd>${esc(p.result)}</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
           ${p.url ? `<a class="more" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(host(p.url))} <span aria-hidden="true">↗</span></a>` : ""}
         </div>
       </article>`
       )
       .join("");
+
+    // "So lief das Projekt" auf- und zuklappen
+    cases.addEventListener("click", (e) => {
+      const btn = e.target.closest(".card__toggle");
+      if (!btn) return;
+      const open = btn.getAttribute("aria-expanded") !== "true";
+      btn.setAttribute("aria-expanded", String(open));
+      btn.closest(".card__more").classList.toggle("is-open", open);
+    });
   }
 
   // Kompakte Liste

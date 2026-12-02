@@ -246,9 +246,11 @@ h1, h2, h3 {
 }
 
 /* ---------- Projektkarten ---------- */
+/* align-items: start, damit eine aufgeklappte Karte die anderen nicht mitstreckt */
 .cards {
   display: grid;
   gap: 1.5rem;
+  align-items: start;
 }
 
 .card {
@@ -310,24 +312,26 @@ h1, h2, h3 {
 }
 
 .card__more {
-  margin-top: auto;
+  align-self: stretch;
   margin-bottom: 1.25rem;
 }
 
-.card__more summary {
+.card__toggle {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
   font-size: 0.9375rem;
   font-weight: 600;
   color: var(--denim);
   cursor: pointer;
-  list-style: none;
 }
 
-.card__more summary::-webkit-details-marker { display: none; }
-
-.card__more summary::before {
+/* Plus, das sich beim Öffnen zum Kreuz dreht */
+.card__toggle::before {
   content: "+";
   display: grid;
   place-items: center;
@@ -335,11 +339,56 @@ h1, h2, h3 {
   height: 1.4rem;
   border-radius: 50%;
   background: var(--sky);
-  font-size: 1rem;
+  font-size: 1.05rem;
   line-height: 1;
+  transition: transform 0.35s ease, background-color 0.2s;
 }
 
-.card__more[open] summary::before { content: "–"; }
+.card__toggle:hover::before { background: #c9d6ea; }
+
+.is-open .card__toggle::before { transform: rotate(45deg); }
+
+/* Weiches Auf- und Zuklappen über die Zeilenhöhe 0fr → 1fr */
+.card__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition:
+    grid-template-rows 0.4s cubic-bezier(0.2, 0.7, 0.2, 1),
+    visibility 0s linear 0.4s;
+}
+
+.is-open .card__panel {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows 0.4s cubic-bezier(0.2, 0.7, 0.2, 1),
+    visibility 0s linear 0s;
+}
+
+.card__panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.card__panel .steps {
+  opacity: 0;
+  transform: translateY(-0.4rem);
+  transition: opacity 0.3s ease, transform 0.4s ease;
+}
+
+.is-open .card__panel .steps {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0.08s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card__toggle::before,
+  .card__panel,
+  .is-open .card__panel,
+  .card__panel .steps { transition: none; }
+}
 
 .steps { margin: 1rem 0 0; }
 

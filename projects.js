@@ -10,9 +10,9 @@ window.FEATURED = [
     kind: "Produktkonfigurator für Privat- und Firmenkunden",
     title: "Ein Geschenkbox-Konfigurator, der Firmenbestellungen mitdenkt",
     situation:
-      "Der bisherige Konfigurator war umständlich zu bedienen. Firmenkunden bestellen außerdem oft viele Boxen auf einmal, an viele verschiedene Adressen.",
+      "Firmenkunden konnten im Shop keine Box direkt bestellen, sondern mussten jede Anfrage per Mail schicken. Und viele Kunden fanden den alten Konfigurator schwer zu bedienen.",
     work:
-      "Neuentwicklung mit getrennten Wegen für Privat- und Firmenkunden: Anschreiben als PDF, Versand an mehrere Adressen, Packlisten für das Lager und Anbindung an die Buchhaltung. Ab 50 Boxen wird aus der Bestellung eine Projektanfrage.",
+      "Ich habe den Konfigurator neu entwickelt, mit einem eigenen Weg für Privat- und für Firmenkunden. Firmen legen ihrer Bestellung ein Anschreiben als PDF bei und verschicken die Boxen an beliebig viele Adressen. Im Hintergrund entstehen automatisch Packlisten fürs Lager, und die Bestellungen laufen direkt in die Buchhaltung. Ab 50 Boxen wird aus der Bestellung eine Projektanfrage, damit große Aufträge persönlich betreut werden.",
     result:
       "Deutlich einfacher zu bedienen als der Vorgänger, und der Ablauf ist vom Warenkorb bis zum Packtisch durchgeplant.",
     img: "img/ooobox.jpg",
