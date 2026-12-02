@@ -1,15 +1,14 @@
 // Projektdaten. Einträge hier ändern, löschen oder ergänzen – die Seite baut sich daraus auf.
 // type: "design" | "konfigurator" | "app" | "prozesse" | "migration"
-// total: Anzahl aller Projekte dieser Art (für die Packliste), auch wenn nicht alle als Karte gezeigt werden
 // img: optionaler Screenshot aus dem Ordner img/ (Querformat 16:10)
 // url: optionaler Link zum Live-Shop
 
 window.PROJECT_TYPES = {
-  design: { label: "Webdesign", plural: "Webdesign", total: 28 },
-  konfigurator: { label: "Konfigurator", plural: "Konfiguratoren", total: 5 },
-  app: { label: "App", plural: "Weitere Apps", total: 3 },
-  prozesse: { label: "Prozesse & Schnittstellen", plural: "Prozesse & Schnittstellen", total: 3 },
-  migration: { label: "Systemumstellung", plural: "Systemumstellungen", total: 1 },
+  konfigurator: { label: "Konfigurator", plural: "Konfiguratoren" },
+  app: { label: "App", plural: "Weitere Apps" },
+  prozesse: { label: "Prozesse & Schnittstellen", plural: "Prozesse & Schnittstellen" },
+  migration: { label: "Systemumstellung", plural: "Systemumstellungen" },
+  design: { label: "Webdesign", plural: "Webdesign" },
 };
 
 window.PROJECTS = [
@@ -32,15 +31,6 @@ window.PROJECTS = [
     url: "https://luftballon-ballonshop.de/",
   },
   {
-    shop: "Träumer Schlafkultur",
-    type: "design",
-    title: "Webdesign für eine Bettenmanufaktur",
-    text: "Gestaltung des Onlineshops einer Boxspringbetten-Manufaktur aus Osnabrück, mit Fokus auf UX/UI.",
-    tags: ["UX/UI", "Webdesign", "E-Commerce"],
-    img: "img/traeumer.jpg",
-    url: "https://traeumer-schlafkultur.de/",
-  },
-  {
     shop: "Blufood",
     type: "app",
     title: "Bonusprogramm für Stammkunden",
@@ -59,15 +49,6 @@ window.PROJECTS = [
     url: "https://genuss-laden.com/products/geschenkekonfigurator",
   },
   {
-    shop: "Teekontor Hildesheim",
-    type: "design",
-    title: "Webdesign für ein Teefachgeschäft",
-    text: "Gestaltung des Onlineshops eines Teefachgeschäfts in Hildesheim, mit Fokus auf UX/UI.",
-    tags: ["UX/UI", "Webdesign", "E-Commerce"],
-    img: "img/teekontor.jpg",
-    url: "https://teekontor-hildesheim.de/",
-  },
-  {
     shop: "Vogelvilla",
     type: "prozesse",
     title: "Bestellungen automatisch an die Logistik",
@@ -82,15 +63,6 @@ window.PROJECTS = [
     tags: ["Personalisierung", "Fertigung", "Automatisierung"],
     img: "img/elefantenholz.jpg",
     url: "https://elefantenholz.com/products/personalisierbarer-schriftzug",
-  },
-  {
-    shop: "Jack Kinsky",
-    type: "design",
-    title: "Webdesign für eine Ledermarke",
-    text: "Gestaltung des Onlineshops einer Hamburger Marke für Lederwaren, mit Fokus auf UX/UI.",
-    tags: ["UX/UI", "Webdesign", "E-Commerce"],
-    img: "img/jackkinsky.jpg",
-    url: "https://jackkinsky.de/",
   },
   {
     shop: "Visionz",
@@ -111,15 +83,6 @@ window.PROJECTS = [
     url: "https://vorhangfritze.de/products/florenz",
   },
   {
-    shop: "Sitzprofis",
-    type: "design",
-    title: "Webdesign für einen B2B-Ersatzteilshop",
-    text: "Gestaltung des Onlineshops für Fahrersitze und Ersatzteile in Landtechnik, Bau und Transport, mit Fokus auf UX/UI.",
-    tags: ["UX/UI", "Webdesign", "B2B"],
-    img: "img/sitzprofis.jpg",
-    url: "https://www.sitzprofis.de/",
-  },
-  {
     shop: "Deutschle",
     type: "app",
     title: "PDF-Generator für Urkunden",
@@ -136,21 +99,12 @@ window.PROJECTS = [
     url: "https://elli-hoop.de/products/elli-hoop-reifen-m",
   },
   {
-    shop: "Soltendieck",
+    shop: "28 Onlineshops",
     type: "design",
-    title: "Webdesign für ein Bettenfachgeschäft",
-    text: "Gestaltung des Onlineshops eines Hannoveraner Bettenfachgeschäfts mit Tradition seit 1909, mit Fokus auf UX/UI.",
-    tags: ["UX/UI", "Webdesign", "Einzelhandel"],
-    img: "img/soltendieck.jpg",
-    url: "https://soltendieck.de/",
-  },
-  {
-    shop: "Aquafeel",
-    type: "design",
-    title: "Webdesign für eine Schweizer Sportmarke",
-    text: "Gestaltung des Onlineshops für Trainings- und Wettkampfausrüstung im Schwimmsport, mit Fokus auf UX/UI.",
-    tags: ["UX/UI", "Webdesign", "Schweiz"],
-    img: "img/aquafeel.jpg",
-    url: "https://aquafeel.ch/",
+    title: "Gestaltung von Onlineshops",
+    text: "Neben der Entwicklung habe ich 28 Shops gestaltet, mit Fokus auf UX/UI. Darunter Träumer Schlafkultur, Teekontor Hildesheim, Jack Kinsky, Sitzprofis, Soltendieck und Aquafeel aus der Schweiz.",
+    tags: ["UX/UI", "Webdesign", "E-Commerce"],
+    img: "img/traeumer.jpg",
+    url: "https://traeumer-schlafkultur.de/",
   },
 ];
