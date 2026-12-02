@@ -202,11 +202,26 @@ h1, h2, h3 {
   text-underline-offset: 0.3em;
 }
 
+/* Mobil: Foto als leicht gedrehte Karte, die nach unten in den Hintergrund
+   ausblendet. Der Text schiebt sich darüber. */
 .hero__photo {
-  width: min(100%, 20rem);
+  position: relative;
+  z-index: 0;
+  width: min(80%, 20rem);
   margin: 0;
-  justify-self: center;
+  justify-self: end;
+  transform: rotate(2.5deg);
+  -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent 97%);
+  mask-image: linear-gradient(to bottom, #000 50%, transparent 97%);
 }
+
+.hero__text {
+  position: relative;
+  z-index: 1;
+  margin-top: -7.5rem;
+}
+
+.hero__photo[data-missing] + .hero__text { margin-top: 0; }
 
 .hero__photo img {
   display: block;
@@ -584,7 +599,11 @@ h1, h2, h3 {
   color: var(--denim);
 }
 
-.timeline + .timeline__group { margin-top: clamp(2.5rem, 6vw, 3.5rem); }
+/* Jede Gruppe mit eigener Abschlusslinie und deutlichem Abstand,
+   damit Praktikum und Ausbildung nicht zusammengehörig wirken */
+.timeline li:last-child { border-bottom: 1px solid var(--rule); }
+
+.timeline + .timeline__group { margin-top: clamp(3.5rem, 9vw, 5rem); }
 
 .timeline h4 {
   margin: 0;
@@ -689,7 +708,11 @@ h1, h2, h3 {
     grid-row: 1;
     width: 100%;
     justify-self: stretch;
+    transform: none;
+    -webkit-mask-image: none;
+    mask-image: none;
   }
+  .hero__text { margin-top: 0; }
 
   /* Steps in schmalen Karten untereinander statt nebeneinander */
   .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
