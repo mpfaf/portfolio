@@ -37,7 +37,7 @@ window.FEATURED = [
     situation:
       "Unter einem Produktkonfigurator können sich viele Interessenten wenig vorstellen, solange sie keinen für ihr eigenes Produkt gesehen haben.",
     work:
-      "Ein Fragebogen in sechs Schritten. Aus den Antworten erzeugt eine KI einen individuellen Konfigurator in einem echten Shopify-Demo-Store.",
+      "Ein Fragebogen in sechs Schritten. Aus den Antworten erzeugt eine KI einen individuellen Konfigurator in einem echten Demo-Shop.",
     result: "Interessenten probieren ihren eigenen Konfigurator aus, bevor das erste Gespräch stattfindet.",
     img: "img/visionz-ki.jpg",
     url: "https://www.visionz.de/gratis-konfigurator",
