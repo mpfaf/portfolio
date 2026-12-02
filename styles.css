@@ -166,10 +166,17 @@ h1, h2, h3 {
   color: rgb(255 255 255 / 0.9);
 }
 
-.hero__open {
-  margin: 1.5rem 0 0;
+.hero__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 2.5rem;
+  margin-top: 1.5rem;
   padding-top: 1rem;
   border-top: 1px solid rgb(255 255 255 / 0.25);
+}
+
+.hero__open {
+  margin: 0;
   font-weight: 500;
 }
 
