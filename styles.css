@@ -572,10 +572,20 @@ h1, h2, h3 {
   color: var(--denim);
 }
 
-.timeline h3 {
+.timeline__group {
+  color: var(--denim);
+}
+
+.timeline + .timeline__group { margin-top: clamp(2.5rem, 6vw, 3.5rem); }
+
+.timeline h4 {
   margin: 0;
+  font-family: var(--display);
   font-size: 1.15rem;
+  font-weight: 700;
   line-height: 1.35;
+  letter-spacing: -0.015em;
+  color: var(--ink);
 }
 
 .timeline p {

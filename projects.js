@@ -76,7 +76,7 @@ window.PROJECTS = [
   {
     shop: "Blufood",
     kind: "App",
-    text: "Bonusprogramm: Kundinnen und Kunden sammeln beim Kauf Punkte und lösen sie für Geschenke oder Rabatte ein.",
+    text: "Bonusprogramm: Kunden sammeln beim Kauf Punkte und lösen sie für Geschenke oder Rabatte ein.",
     img: "img/blufood.jpg",
     url: "https://blufood.de/pages/meeresperlen",
   },
