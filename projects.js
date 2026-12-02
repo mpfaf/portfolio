@@ -83,7 +83,7 @@ window.PROJECTS = [
   {
     shop: "Vogelvilla",
     kind: "Schnittstelle",
-    text: "Bestellungen aus mehreren Verkaufskanälen werden automatisch in eine Tabelle für Logistik und Manufaktur übertragen.",
+    text: "Bestellungen aus mehreren Verkaufskanälen werden über Billbee automatisch in eine Google-Tabelle für Logistik und Manufaktur übertragen.",
     status: "Läuft im Hintergrund",
   },
   {

@@ -108,9 +108,10 @@ h1, h2, h3 {
 
 .top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 1rem;
+  gap: 0.6rem 1rem;
   padding-block: 1.25rem;
 }
 
@@ -121,7 +122,8 @@ h1, h2, h3 {
 
 .top nav {
   display: flex;
-  gap: clamp(0.9rem, 3vw, 2rem);
+  flex-wrap: wrap;
+  gap: 0.4rem clamp(1rem, 3vw, 2rem);
 }
 
 .top nav a {
@@ -129,8 +131,6 @@ h1, h2, h3 {
   color: rgb(255 255 255 / 0.8);
   text-decoration: none;
 }
-
-.top nav a:not(:last-child) { display: none; }
 
 .top nav a:hover {
   color: var(--white);
@@ -672,7 +672,6 @@ h1, h2, h3 {
 
 /* ---------- Ab Tablet ---------- */
 @media (min-width: 36rem) {
-  .top nav a:not(:last-child) { display: inline; }
 
   .steps div {
     display: grid;
