@@ -17,7 +17,9 @@
       ${
         p.img
           ? `<a class="card__shot" href="${esc(p.url || p.img)}" target="_blank" rel="noopener" aria-label="${esc(p.shop)} ansehen (öffnet neues Fenster)"><img src="${esc(p.img)}" alt="Screenshot: ${esc(p.shop)}" loading="lazy" width="1200" height="750"></a>`
-          : ""
+          : `<div class="card__shot card__shot--empty"><span class="card__plate">${esc(p.shop)}</span>${
+              p.status ? `<span class="card__status">${esc(p.status)}</span>` : ""
+            }</div>`
       }
       <div class="card__label">
         <span class="card__shop">${esc(p.shop)}</span>

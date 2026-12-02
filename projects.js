@@ -2,6 +2,7 @@
 // type: "design" | "konfigurator" | "app" | "prozesse" | "migration"
 // img: optionaler Screenshot aus dem Ordner img/ (Querformat 16:10)
 // url: optionaler Link zum Live-Shop
+// status: optionaler Hinweis für Karten ohne Bild, z. B. "2024 · nicht mehr online"
 
 window.PROJECT_TYPES = {
   konfigurator: { label: "Konfigurator", plural: "Konfiguratoren" },
@@ -54,6 +55,7 @@ window.PROJECTS = [
     title: "Bestellungen automatisch an die Logistik",
     text: "Eine Schnittstelle überträgt Bestellungen aus mehreren Verkaufskanälen in eine Tabelle, mit der Logistik und Manufaktur direkt arbeiten. Kein Abtippen mehr.",
     tags: ["Prozessautomatisierung", "Logistik", "Billbee", "Google Sheets"],
+    status: "Läuft im Hintergrund",
   },
   {
     shop: "Elefantenholz",
@@ -87,6 +89,7 @@ window.PROJECTS = [
     type: "app",
     title: "PDF-Generator für Urkunden",
     text: "Eine App, die Urkunden automatisch als PDF erzeugt.",
+    status: "2024 · nicht mehr online",
     tags: ["PDF-Erzeugung", "Automatisierung", "App"],
   },
   {
