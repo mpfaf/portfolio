@@ -69,7 +69,7 @@ window.PROJECTS = [
   {
     shop: "Elli Hoop",
     kind: "Konfigurator",
-    text: "Hula-Hoop-Reifen mit Farbe pro Segment und optionaler Gravur, die in Bestellung und Erstattung verbunden bleibt.",
+    text: "Hula-Hoop-Reifen mit Farbe pro Segment und optionaler Gravur, die bei Bestellung und Erstattung mit dem Reifen verknüpft bleibt.",
     img: "img/ellihoop.jpg",
     url: "https://elli-hoop.de/products/elli-hoop-reifen-m",
   },
