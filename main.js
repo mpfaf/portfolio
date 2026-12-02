@@ -14,6 +14,11 @@
     .map(
       (p) => `
     <li class="card" data-type="${esc(p.type)}">
+      ${
+        p.img
+          ? `<a class="card__shot" href="${esc(p.url || p.img)}" target="_blank" rel="noopener" aria-label="${esc(p.shop)} ansehen (öffnet neues Fenster)"><img src="${esc(p.img)}" alt="Screenshot: ${esc(p.shop)}" loading="lazy" width="1200" height="750"></a>`
+          : ""
+      }
       <div class="card__label">
         <span class="card__shop">${esc(p.shop)}</span>
         <span>${esc(TYPES[p.type]?.label || p.type)}</span>

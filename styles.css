@@ -331,6 +331,27 @@ a { color: inherit; }
 
 .card[hidden] { display: none; }
 
+.card__shot {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.card__shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card__shot:hover img { transform: scale(1.03); }
+}
+
 .card__label {
   display: flex;
   justify-content: space-between;
