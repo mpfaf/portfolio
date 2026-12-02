@@ -653,23 +653,18 @@ h1, h2, h3 {
 
 /* ---------- Ab Desktop ---------- */
 @media (min-width: 52rem) {
-  /* Foto rechts, ragt unten aus der blauen Fläche heraus */
+  /* Foto rechts, oben bündig mit der Begrüßung */
   .hero {
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
     gap: clamp(2.5rem, 6vw, 5rem);
     align-items: start;
-    padding-block: clamp(2.5rem, 6vw, 4.5rem) 0;
+    padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3.5rem, 7vw, 5.5rem);
   }
-  .hero__text { padding-bottom: clamp(3.5rem, 7vw, 5.5rem); }
   .hero__photo {
     grid-column: 2;
     grid-row: 1;
-    align-self: end;
     width: 100%;
-    margin-bottom: -5rem;
   }
-
-  .section--first { padding-top: calc(5rem + clamp(3rem, 6vw, 4.5rem)); }
 
   /* Steps in schmalen Karten untereinander statt nebeneinander */
   .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
