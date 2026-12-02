@@ -1,19 +1,21 @@
 // Projektdaten. Einträge hier ändern, löschen oder ergänzen – die Seite baut sich daraus auf.
-// type: "prozesse" | "migration" | "produkt" | "design"
+// type: "design" | "konfigurator" | "app" | "prozesse" | "migration"
+// total: Anzahl aller Projekte dieser Art (für die Packliste), auch wenn nicht alle als Karte gezeigt werden
 // img: optionaler Screenshot aus dem Ordner img/ (Querformat 16:10)
 // url: optionaler Link zum Live-Shop
 
 window.PROJECT_TYPES = {
-  prozesse: { label: "Prozesse & Schnittstellen", plural: "Prozesse & Schnittstellen" },
-  migration: { label: "Systemumstellung", plural: "Systemumstellungen" },
-  produkt: { label: "Digitales Produkt", plural: "Digitale Produkte" },
-  design: { label: "Webdesign & UX", plural: "Webdesign & UX" },
+  design: { label: "Webdesign", plural: "Webdesign", total: 28 },
+  konfigurator: { label: "Konfigurator", plural: "Konfiguratoren", total: 5 },
+  app: { label: "App", plural: "Weitere Apps", total: 3 },
+  prozesse: { label: "Prozesse & Schnittstellen", plural: "Prozesse & Schnittstellen", total: 3 },
+  migration: { label: "Systemumstellung", plural: "Systemumstellungen", total: 1 },
 };
 
 window.PROJECTS = [
   {
     shop: "ooobox",
-    type: "produkt",
+    type: "konfigurator",
     title: "Bestellstrecke für Firmengeschenke",
     text: "Neuentwicklung des Geschenkbox-Konfigurators mit deutlich besserer Bedienbarkeit, getrennt für Privat- und Firmenkunden. Dazu Versand an viele Adressen, Packlisten für das Lager und Anbindung an die Buchhaltung.",
     tags: ["UX", "B2B", "Lager & Versand", "Buchhaltung"],
@@ -30,31 +32,6 @@ window.PROJECTS = [
     url: "https://luftballon-ballonshop.de/",
   },
   {
-    shop: "Vogelvilla",
-    type: "prozesse",
-    title: "Bestellungen automatisch an die Logistik",
-    text: "Eine Schnittstelle überträgt Bestellungen aus mehreren Verkaufskanälen in eine Tabelle, mit der Logistik und Manufaktur direkt arbeiten. Kein Abtippen mehr.",
-    tags: ["Prozessautomatisierung", "Logistik", "Billbee", "Google Sheets"],
-  },
-  {
-    shop: "Blufood",
-    type: "produkt",
-    title: "Bonusprogramm für Stammkunden",
-    text: "Kundinnen und Kunden sammeln beim Kauf Punkte („Meeresperlen“) und lösen sie für Geschenke oder Rabatte ein.",
-    tags: ["Kundenbindung", "Loyalty", "App"],
-    img: "img/blufood.jpg",
-    url: "https://blufood.de/pages/meeresperlen",
-  },
-  {
-    shop: "Jülicher Genussladen",
-    type: "produkt",
-    title: "Geschenkkörbe online zusammenstellen",
-    text: "Eine bewährte Lösung auf einen neuen Kunden übertragen und erweitert: fünf klare Schritte, Altersprüfung bei Alkohol, Grußkarten und Versand an mehrere Adressen.",
-    tags: ["Wiederverwendung", "Rechtliche Anforderungen", "Versand"],
-    img: "img/jueli.jpg",
-    url: "https://genuss-laden.com/products/geschenkekonfigurator",
-  },
-  {
     shop: "Träumer Schlafkultur",
     type: "design",
     title: "Webdesign für eine Bettenmanufaktur",
@@ -64,13 +41,22 @@ window.PROJECTS = [
     url: "https://traeumer-schlafkultur.de/",
   },
   {
-    shop: "Elefantenholz",
-    type: "produkt",
-    title: "Personalisierte Schriftzüge",
-    text: "Kundinnen und Kunden sehen ihr Produkt sofort in der Vorschau. Aus jeder Bestellung entstehen automatisch die Dateien für die Fertigung.",
-    tags: ["Personalisierung", "Fertigung", "Automatisierung"],
-    img: "img/elefantenholz.jpg",
-    url: "https://elefantenholz.com/products/personalisierbarer-schriftzug",
+    shop: "Blufood",
+    type: "app",
+    title: "Bonusprogramm für Stammkunden",
+    text: "Kundinnen und Kunden sammeln beim Kauf Punkte („Meeresperlen“) und lösen sie für Geschenke oder Rabatte ein.",
+    tags: ["Kundenbindung", "Loyalty", "App"],
+    img: "img/blufood.jpg",
+    url: "https://blufood.de/pages/meeresperlen",
+  },
+  {
+    shop: "Jülicher Genussladen",
+    type: "konfigurator",
+    title: "Geschenkkörbe online zusammenstellen",
+    text: "Eine bewährte Lösung auf einen neuen Kunden übertragen und erweitert: fünf klare Schritte, Altersprüfung bei Alkohol, Grußkarten und Versand an mehrere Adressen.",
+    tags: ["Wiederverwendung", "Rechtliche Anforderungen", "Versand"],
+    img: "img/jueli.jpg",
+    url: "https://genuss-laden.com/products/geschenkekonfigurator",
   },
   {
     shop: "Teekontor Hildesheim",
@@ -82,20 +68,20 @@ window.PROJECTS = [
     url: "https://teekontor-hildesheim.de/",
   },
   {
-    shop: "Doyoo",
+    shop: "Vogelvilla",
     type: "prozesse",
-    title: "Automatische Gratisbeigaben",
-    text: "Wer ein bestimmtes Produkt kauft, bekommt automatisch ein Geschenk dazu, auch im Abo. Das Team pflegt die Regeln selbst, ohne Entwickler.",
-    tags: ["Verkaufsförderung", "Self-Service", "Abo-Modell"],
+    title: "Bestellungen automatisch an die Logistik",
+    text: "Eine Schnittstelle überträgt Bestellungen aus mehreren Verkaufskanälen in eine Tabelle, mit der Logistik und Manufaktur direkt arbeiten. Kein Abtippen mehr.",
+    tags: ["Prozessautomatisierung", "Logistik", "Billbee", "Google Sheets"],
   },
   {
-    shop: "Belanoti",
-    type: "produkt",
-    title: "Boxspringbetten nach Wunsch",
-    text: "Viele voneinander abhängige Optionen verständlich aufbereitet. Preise werden nach festen Regeln berechnet, mehrsprachig und für mehrere Länder.",
-    tags: ["Preislogik", "Internationalisierung", "UX"],
-    img: "img/belanoti.jpg",
-    url: "https://belanoti.com/collections/boxspringbett-konfigurieren",
+    shop: "Elefantenholz",
+    type: "konfigurator",
+    title: "Personalisierte Schriftzüge",
+    text: "Kundinnen und Kunden sehen ihr Produkt sofort in der Vorschau. Aus jeder Bestellung entstehen automatisch die Dateien für die Fertigung.",
+    tags: ["Personalisierung", "Fertigung", "Automatisierung"],
+    img: "img/elefantenholz.jpg",
+    url: "https://elefantenholz.com/products/personalisierbarer-schriftzug",
   },
   {
     shop: "Jack Kinsky",
@@ -107,8 +93,17 @@ window.PROJECTS = [
     url: "https://jackkinsky.de/",
   },
   {
+    shop: "Visionz",
+    type: "app",
+    title: "KI-Generator für Demo-Konfiguratoren",
+    text: "Interessenten beantworten sechs kurze Fragen und bekommen in rund zwei Minuten einen individuellen Produktkonfigurator, den sie live in einem Shopify-Demo-Store testen können.",
+    tags: ["Künstliche Intelligenz", "Lead-Generierung", "Automatisierung"],
+    img: "img/visionz-ki.jpg",
+    url: "https://www.visionz.de/gratis-konfigurator",
+  },
+  {
     shop: "Vorhangfritze",
-    type: "produkt",
+    type: "konfigurator",
     title: "Gardinen nach Maß",
     text: "In vier Schritten zum fertigen Vorhang: Stoff, Farbe, Anbringung und Schiene. Vorbelegt über Links aus Kampagnen, Rückfragen direkt per E-Mail oder WhatsApp.",
     tags: ["Marketing-Kampagnen", "Kundenkontakt"],
@@ -125,8 +120,15 @@ window.PROJECTS = [
     url: "https://www.sitzprofis.de/",
   },
   {
+    shop: "Deutschle",
+    type: "app",
+    title: "PDF-Generator für Urkunden",
+    text: "Eine App, die Urkunden automatisch als PDF erzeugt.",
+    tags: ["PDF-Erzeugung", "Automatisierung", "App"],
+  },
+  {
     shop: "Elli Hoop",
-    type: "produkt",
+    type: "konfigurator",
     title: "Hula-Hoop-Reifen mit Gravur",
     text: "Modell und Farben pro Segment wählen, optional mit Gravur. Reifen und Gravur bleiben in Bestellung und Erstattung immer verbunden.",
     tags: ["Personalisierung", "Bestellprozess"],
@@ -150,19 +152,5 @@ window.PROJECTS = [
     tags: ["UX/UI", "Webdesign", "Schweiz"],
     img: "img/aquafeel.jpg",
     url: "https://aquafeel.ch/",
-  },
-  {
-    shop: "Ellermann",
-    type: "produkt",
-    title: "Anfragestrecke für Geschäftskunden",
-    text: "Container in einer 3D-Ansicht zusammenstellen. Geschäftskunden werden freigeschaltet, am Ende steht eine Anfrage oder ein Auftragsentwurf.",
-    tags: ["B2B", "Vertrieb", "3D-Ansicht"],
-  },
-  {
-    shop: "Papieroffizin",
-    type: "produkt",
-    title: "Handgeschöpftes Papier nach Maß",
-    text: "Rohstoff, Format und Grammatur wählen, eigene Dateien hochladen. Bestellung und Fertigung stimmen immer überein.",
-    tags: ["Manufaktur", "Datei-Upload"],
   },
 ];

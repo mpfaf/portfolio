@@ -56,21 +56,22 @@
     });
   });
 
-  // Packliste: Positionen aus den Projekten zählen
+  // Packliste: Gesamtzahl pro Art (total), sonst die Anzahl der Karten
   const rows = document.getElementById("slip-rows");
   if (rows) {
+    const qty = (k) => TYPES[k].total ?? counts[k] ?? 0;
     rows.innerHTML = Object.keys(TYPES)
-      .filter((k) => counts[k])
+      .filter((k) => qty(k))
       .map(
         (k, i) =>
-          `<li data-print style="--i:${i}"><span class="slip__qty">${counts[k]}×</span><span>${esc(
+          `<li data-print style="--i:${i}"><span class="slip__qty">${qty(k)}×</span><span>${esc(
             TYPES[k].plural
           )}</span><span class="slip__check" aria-hidden="true">✓</span></li>`
       )
       .join("");
     const sum = document.getElementById("slip-sum");
     if (sum) {
-      sum.style.setProperty("--i", Object.keys(counts).length);
+      sum.style.setProperty("--i", Object.keys(TYPES).length);
       const total = sum.querySelector("[data-total]");
       if (!total.textContent.trim()) total.textContent = projects.length;
     }
