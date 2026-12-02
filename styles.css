@@ -584,6 +584,12 @@ h1, h2, h3 {
   font-size: 0.96rem;
 }
 
+.timeline .timeline__note {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
 /* ---------- Kenntnisse ---------- */
 .skills {
   display: grid;
