@@ -95,8 +95,8 @@ window.PROJECTS = [
   {
     shop: "28 Onlineshops",
     kind: "Gestaltung",
-    text: "Gestaltung mit Fokus auf UX/UI, unter anderem für Träumer Schlafkultur, Teekontor Hildesheim, Jack Kinsky, Sitzprofis, Soltendieck und Aquafeel.",
-    img: "img/traeumer.jpg",
-    url: "https://traeumer-schlafkultur.de/",
+    text: "Gestaltung mit Fokus auf UX/UI, unter anderem für Jack Kinsky, Teekontor Hildesheim, Sitzprofis, Soltendieck und Aquafeel.",
+    img: "img/jackkinsky.jpg",
+    url: "https://jackkinsky.de/",
   },
 ];
