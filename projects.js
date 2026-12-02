@@ -12,7 +12,7 @@ window.FEATURED = [
     situation:
       "Firmenkunden konnten im Shop keine Box direkt bestellen, sondern mussten jede Anfrage per Mail schicken. Und viele Kunden fanden den alten Konfigurator schwer zu bedienen.",
     work:
-      "Ich habe den Konfigurator neu entwickelt, mit einem eigenen Weg für Privat- und für Firmenkunden. Firmen legen ihrer Bestellung ein Anschreiben als PDF bei und verschicken die Boxen an beliebig viele Adressen. Im Hintergrund entstehen automatisch Packlisten fürs Lager, und die Bestellungen laufen direkt in die Buchhaltung. Ab 50 Boxen wird aus der Bestellung eine Projektanfrage, damit große Aufträge persönlich betreut werden.",
+      "Ich habe den Konfigurator neu entwickelt und dabei vor allem auf eine einfache Bedienung geachtet. Kunden stellen ihre Box Schritt für Schritt zusammen und sehen in einer Vorschau, wie sie sich füllt. Firmenkunden haben einen eigenen Weg, auf dem sie viele Boxen auf einmal bestellen und an verschiedene Adressen schicken können. Ab 50 Boxen wird daraus eine Projektanfrage, damit große Aufträge persönlich betreut werden.",
     result:
       "Im Onlineshop hat sich der Umsatz in den ersten vier Monaten nach dem Start gegenüber dem Vorjahr verdoppelt, nachdem er davor um rund ein Drittel gewachsen war. Der durchschnittliche Bestellwert stieg um rund 40 %.",
     img: "img/ooobox.jpg",
