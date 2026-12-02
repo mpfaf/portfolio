@@ -87,12 +87,6 @@ window.PROJECTS = [
     status: "Läuft im Hintergrund",
   },
   {
-    shop: "Deutschle",
-    kind: "App",
-    text: "Urkunden werden automatisch als PDF erzeugt.",
-    status: "2024, nicht mehr online",
-  },
-  {
     shop: "28 Onlineshops",
     kind: "Gestaltung",
     text: "Gestaltung mit Fokus auf UX/UI, unter anderem für Jack Kinsky, Teekontor Hildesheim, Sitzprofis, Soltendieck und Aquafeel.",
