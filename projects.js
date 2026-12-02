@@ -14,7 +14,7 @@ window.FEATURED = [
     work:
       "Ich habe den Konfigurator neu entwickelt, mit einem eigenen Weg für Privat- und für Firmenkunden. Firmen legen ihrer Bestellung ein Anschreiben als PDF bei und verschicken die Boxen an beliebig viele Adressen. Im Hintergrund entstehen automatisch Packlisten fürs Lager, und die Bestellungen laufen direkt in die Buchhaltung. Ab 50 Boxen wird aus der Bestellung eine Projektanfrage, damit große Aufträge persönlich betreut werden.",
     result:
-      "Deutlich einfacher zu bedienen als der Vorgänger, und der Ablauf ist vom Warenkorb bis zum Packtisch durchgeplant.",
+      "Seit dem Start im Juli 2026 bestellen Firmen ihre Boxen direkt im Shop. Der durchschnittliche Bestellwert lag in den ersten vier Monaten rund 75 % über dem Vorjahr, der Umsatz im November 2026 mehr als dreimal so hoch wie im November 2025.",
     img: "img/ooobox.jpg",
     url: "https://ooobox.de/products/konfigurator",
   },
