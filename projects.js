@@ -64,13 +64,6 @@ window.PROJECTS = [
     url: "https://traeumer-schlafkultur.de/",
   },
   {
-    shop: "GoCart",
-    type: "migration",
-    title: "Zusammenführung in zwei neue Shops",
-    text: "Produkte, technische Daten und Kunden aus dem alten System übernommen. Bestellungen gehen im passenden Format an das ERP-System.",
-    tags: ["Systemmigration", "ERP", "Datenübernahme"],
-  },
-  {
     shop: "Elefantenholz",
     type: "produkt",
     title: "Personalisierte Schriftzüge",
