@@ -1,3 +1,6 @@
+/* Mobile first: Grundregeln gelten fürs Handy,
+   ab 36rem (ca. 576px) und 52rem (ca. 832px) kommen Erweiterungen dazu. */
+
 /* ---------- Farben und Schrift ----------
    Farben aus dem Bewerbungsfoto: Warmgrau des Hintergrunds, Jeansblau der Bluse.
    Eine Schriftfamilie (Archivo) in zwei Breiten: schmal für Namen und Überschriften, normal für Text. */
@@ -88,6 +91,8 @@ a { color: inherit; }
   gap: clamp(0.9rem, 3vw, 2rem);
 }
 
+.top nav a:not(:last-child) { display: none; }
+
 .top nav a {
   font-size: 0.9375rem;
   color: var(--muted);
@@ -103,9 +108,7 @@ a { color: inherit; }
 /* ---------- Einstieg ---------- */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
   gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: end;
   padding-block: clamp(3rem, 7vw, 5.5rem) clamp(4rem, 8vw, 6.5rem);
 }
 
@@ -155,7 +158,11 @@ a { color: inherit; }
   font-weight: 500;
 }
 
-.hero__photo { margin: 0; }
+.hero__photo {
+  grid-row: 1;
+  width: min(100%, 20rem);
+  margin: 0;
+}
 
 .hero__photo img {
   display: block;
@@ -218,12 +225,9 @@ a { color: inherit; }
 
 .case {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   gap: clamp(2rem, 4.5vw, 4rem);
   align-items: start;
 }
-
-.case:nth-child(even) .case__shot { order: 2; }
 
 .case__shot {
   display: block;
@@ -266,8 +270,7 @@ a { color: inherit; }
 
 .case__steps div {
   display: grid;
-  grid-template-columns: 7.5rem 1fr;
-  gap: 1rem;
+  gap: 0.25rem;
   padding-block: 0.85rem;
   border-top: 1px solid var(--rule);
 }
@@ -292,14 +295,16 @@ a { color: inherit; }
 
 .row {
   display: grid;
-  grid-template-columns: 7.5rem minmax(0, 1fr) auto;
-  gap: 1.5rem;
-  align-items: center;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
   padding-block: 1.1rem;
   border-top: 1px solid var(--rule);
 }
 
 .row__thumb {
+  grid-row: span 2;
+  margin-top: 0.3rem;
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 10;
@@ -329,7 +334,7 @@ a { color: inherit; }
 }
 
 .row__kind {
-  margin-left: 0.35rem;
+  display: block;
   font-size: 0.875rem;
   font-weight: 400;
   color: var(--muted);
@@ -342,7 +347,7 @@ a { color: inherit; }
   color: var(--muted);
 }
 
-.row__end { text-align: right; }
+.row__end { grid-column: 2; }
 
 .row__status {
   font-size: 0.875rem;
@@ -352,7 +357,6 @@ a { color: inherit; }
 /* ---------- Über mich ---------- */
 .about {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   gap: 2rem clamp(2.5rem, 6vw, 5rem);
 }
 
@@ -398,7 +402,6 @@ a { color: inherit; }
 
 .timeline li {
   display: grid;
-  grid-template-columns: 11rem 1fr;
   gap: 0.35rem 2rem;
   padding-block: 1.25rem;
   border-top: 1px solid var(--rule);
@@ -431,7 +434,6 @@ a { color: inherit; }
 /* ---------- Kenntnisse ---------- */
 .skills {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0 clamp(2rem, 5vw, 4rem);
   margin: 0;
 }
@@ -477,22 +479,34 @@ a { color: inherit; }
   color: #a7a19c;
 }
 
-/* ---------- Kleinere Bildschirme ---------- */
-@media (max-width: 52rem) {
-  .hero { grid-template-columns: 1fr; align-items: start; }
-  .hero__photo { width: min(100%, 20rem); grid-row: 1; }
-  .case { grid-template-columns: 1fr; }
-  .case:nth-child(even) .case__shot { order: 0; }
-  .about { grid-template-columns: 1fr; }
-  .timeline li { grid-template-columns: 1fr; }
-  .skills { grid-template-columns: 1fr; }
+/* ---------- Ab Tablet ---------- */
+@media (min-width: 36rem) {
+  .top nav a:not(:last-child) { display: inline; }
+
+  .case__steps div { grid-template-columns: 7.5rem 1fr; gap: 1rem; }
+
+  .row {
+    grid-template-columns: 7.5rem minmax(0, 1fr) auto;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  .row__thumb { grid-row: auto; margin-top: 0; }
+  .row__kind { display: inline; margin-left: 0.35rem; }
+  .row__end { grid-column: auto; text-align: right; }
 }
 
-@media (max-width: 36rem) {
-  .top nav a:not(:last-child) { display: none; }
-  .row { grid-template-columns: 5rem minmax(0, 1fr); gap: 1rem; align-items: start; }
-  .row__thumb { grid-row: span 2; margin-top: 0.3rem; }
-  .row__kind { display: block; margin-left: 0; }
-  .row__end { grid-column: 2; text-align: left; }
-  .case__steps div { grid-template-columns: 1fr; gap: 0.25rem; }
+/* ---------- Ab Desktop ---------- */
+@media (min-width: 52rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    align-items: end;
+  }
+  .hero__photo { grid-row: auto; width: auto; }
+
+  .case { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+  .case:nth-child(even) .case__shot { order: 2; }
+
+  .about { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+  .timeline li { grid-template-columns: 11rem 1fr; }
+  .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
