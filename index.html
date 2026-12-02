@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michelle · Shopify-Entwicklung</title>
+  <meta name="description" content="Portfolio: Konfiguratoren, eigene Shopify-Apps und Automationen für Onlinehändler.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Martian+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="wrap top">
+    <a class="top__handle" href="#">mpfaf</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#projekte">Projekte</a>
+      <a href="#ueber-mich">Über mich</a>
+      <a href="#werkzeug">Werkzeug</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="hero__who" data-photo>
+          <img class="avatar" src="foto.jpg" alt="" width="56" height="56" data-optional>
+          <p class="eyebrow">Michelle · Shopify-Entwicklung</p>
+        </div>
+        <h1>Ich baue die Teile eines Shops, die es <em>im App Store nicht gibt.</em></h1>
+        <p class="lede">Produkt-Konfiguratoren, eigene Shopify-Apps und Automationen für Händler, deren Sortiment nicht in ein Standard-Theme passt.</p>
+        <a class="btn" href="#projekte">Projekte ansehen <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <aside class="slip" aria-label="Packliste: Überblick über alle Projekte">
+        <div class="slip__head" data-print>
+          <span class="slip__title">PACKLISTE</span>
+          <span class="slip__meta">mpfaf / 2026</span>
+        </div>
+        <ul class="slip__rows" id="slip-rows"></ul>
+        <div class="slip__sum" id="slip-sum" data-print>
+          <span>Projekte gesamt</span><span data-total></span>
+        </div>
+        <div class="barcode" id="barcode" data-text="SHOPIFY-MPFAF" aria-hidden="true" data-print style="--i:6"></div>
+        <div class="slip__code" aria-hidden="true" data-print style="--i:7">github.com/mpfaf</div>
+      </aside>
+    </section>
+
+    <section class="section" id="projekte" aria-labelledby="projekte-titel">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <h2 id="projekte-titel">Projekte</h2>
+            <p class="section__intro">Kundenprojekte, die ich in der Agentur entwickelt und betreut habe. Der Code liegt in privaten Repositories, gern zeige ich ihn im Gespräch.</p>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Projekte filtern"></div>
+        </div>
+        <ul class="grid" id="grid"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="ueber-mich" aria-labelledby="ueber-titel">
+      <div class="wrap about" data-photo>
+        <figure class="about__photo">
+          <img src="foto.jpg" alt="Porträt von Michelle" width="600" height="800" loading="lazy" data-optional>
+        </figure>
+        <div class="about__text">
+          <h2 id="ueber-titel">Über mich</h2>
+          <!-- PLATZHALTER: eigenen Text einsetzen -->
+          <p class="placeholder">[2–3 Sätze über dich: Was machst du, seit wann, und was reizt dich an Shopify-Projekten?]</p>
+          <p class="placeholder">[Ausbildung / Studium, aktuelle Position, wonach du suchst]</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="werkzeug" aria-labelledby="werkzeug-titel">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="werkzeug-titel">Werkzeug</h2>
+        </div>
+        <dl class="stack">
+          <div>
+            <dt>Shopify</dt>
+            <dd>Admin GraphQL API</dd>
+            <dd>Theme App Extensions &amp; Liquid</dd>
+            <dd>Checkout- und Zahlungsanpassungen</dd>
+            <dd>Webhooks &amp; Metafelder</dd>
+            <dd>Order Printer</dd>
+          </div>
+          <div>
+            <dt>Apps</dt>
+            <dd>Remix &amp; React</dd>
+            <dd>TypeScript / JavaScript</dd>
+            <dd>Prisma &amp; SQLite</dd>
+            <dd>Polaris</dd>
+            <dd>Three.js</dd>
+            <dd>Jest, Vitest, Playwright</dd>
+          </div>
+          <div>
+            <dt>Betrieb</dt>
+            <dd>Fly.io &amp; Docker</dd>
+            <dd>Litestream-Backups</dd>
+            <dd>Git &amp; GitHub</dd>
+          </div>
+          <div>
+            <dt>Daten &amp; Automation</dt>
+            <dd>Python-Skripte</dd>
+            <dd>CSV-Importe &amp; Migrationen</dd>
+            <dd>Warenwirtschafts-Abgleich</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap contact" id="kontakt">
+    <h2>Sie suchen jemanden für Ihren Shopify-Shop? Ich freue mich auf Ihre Nachricht.</h2>
+    <div class="contact__links">
+      <!-- PLATZHALTER: E-Mail und LinkedIn eintragen -->
+      <a class="btn" href="mailto:name@example.com">E-Mail schreiben <span aria-hidden="true">→</span></a>
+      <a class="btn btn--ghost" href="https://www.linkedin.com/in/DEIN-PROFIL">LinkedIn</a>
+      <a class="btn btn--ghost" href="https://github.com/mpfaf">GitHub</a>
+    </div>
+    <p class="contact__note mono">© 2026 Michelle</p>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
