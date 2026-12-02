@@ -152,9 +152,11 @@ window.PROJECTS = [
   {
     shop: "Aquafeel",
     type: "design",
-    title: "Webdesign für einen Onlineshop",
-    text: "Gestaltung des Onlineshops mit Fokus auf UX/UI.",
-    tags: ["UX/UI", "Webdesign"],
+    title: "Webdesign für eine Schweizer Sportmarke",
+    text: "Gestaltung des Onlineshops für Trainings- und Wettkampfausrüstung im Schwimmsport, mit Fokus auf UX/UI.",
+    tags: ["UX/UI", "Webdesign", "Schweiz"],
+    img: "img/aquafeel.jpg",
+    url: "https://aquafeel.ch/",
   },
   {
     shop: "Ellermann",
@@ -162,13 +164,6 @@ window.PROJECTS = [
     title: "Anfragestrecke für Geschäftskunden",
     text: "Container in einer 3D-Ansicht zusammenstellen. Geschäftskunden werden freigeschaltet, am Ende steht eine Anfrage oder ein Auftragsentwurf.",
     tags: ["B2B", "Vertrieb", "3D-Ansicht"],
-  },
-  {
-    shop: "Duette",
-    type: "produkt",
-    title: "Plissees nach Maß",
-    text: "Maßanfertigung mit Preistabellen. Von jeder Stoffseite führt ein direkter Einstieg in die passende Konfiguration.",
-    tags: ["Maßanfertigung", "Preistabellen"],
   },
   {
     shop: "Papieroffizin",
