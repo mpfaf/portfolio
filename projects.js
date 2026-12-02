@@ -20,12 +20,12 @@ window.FEATURED = [
   },
   {
     shop: "Luftballon Ballonshop",
-    kind: "Systemumstellung mit Warenwirtschaft",
+    kind: "Systemumstellung mit Warenwirtschaft und Webdesign",
     title: "Umzug eines Shops mit über 10.000 Artikeln",
     situation:
       "Der Shop lief auf Shopware und sollte zu Shopify wechseln, ohne die Verbindung zur Warenwirtschaft zu verlieren.",
     work:
-      "Produktdaten bereinigt und um Merkmale wie Anlass, Motiv und Größe ergänzt, Kategorien und Weiterleitungen erzeugt, die Warenwirtschaft angebunden.",
+      "Produktdaten bereinigt und um Merkmale wie Anlass, Motiv und Größe ergänzt, Kategorien und Weiterleitungen erzeugt, die Warenwirtschaft angebunden und den neuen Shop gestaltet. Das Design ist bewusst schlicht gehalten, so hat es sich der Kunde gewünscht.",
     result: "Bestände, Bestellungen und Artikel laufen seitdem abgeglichen zwischen Shop und Lager.",
     img: "img/ballonshop.jpg",
     url: "https://luftballon-ballonshop.de/",
