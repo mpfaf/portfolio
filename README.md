@@ -14,7 +14,7 @@ Dann http://localhost:8765 öffnen.
 
 - **Projekte:** `projects.js`. Einträge ändern, löschen oder ergänzen. Filter und Packliste zählen automatisch mit.
 - **Foto:** als `foto.jpg` in diesen Ordner legen. Fehlt es, wird der Fotoplatz ausgeblendet.
-- **Platzhalter** in `index.html` (gestrichelt umrandet bzw. `PLATZHALTER`-Kommentare): Über-mich-Text, E-Mail, LinkedIn.
+- **Texte** (Über mich, Werdegang, Kenntnisse, Kontakt) stehen direkt in `index.html`. LinkedIn ist dort als Kommentar vorbereitet.
 
 Bitte vor einer Veröffentlichung prüfen, ob die Kundennamen gezeigt werden dürfen.
 

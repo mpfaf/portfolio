@@ -66,7 +66,8 @@
     const sum = document.getElementById("slip-sum");
     if (sum) {
       sum.style.setProperty("--i", Object.keys(counts).length);
-      sum.querySelector("[data-total]").textContent = projects.length;
+      const total = sum.querySelector("[data-total]");
+      if (!total.textContent.trim()) total.textContent = projects.length;
     }
   }
 
