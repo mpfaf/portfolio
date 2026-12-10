@@ -14,7 +14,7 @@ window.FEATURED = [
     work:
       "Ich habe den Konfigurator neu entwickelt und dabei vor allem auf eine einfache Bedienung geachtet. Kunden stellen ihre Box Schritt für Schritt zusammen und sehen in einer Vorschau, wie sie sich füllt. Firmenkunden haben einen eigenen Weg, auf dem sie viele Boxen auf einmal bestellen und an verschiedene Adressen schicken können. Ab 50 Boxen wird daraus eine Projektanfrage, damit große Aufträge persönlich betreut werden.",
     result:
-      "Im Onlineshop hat sich der Umsatz in den ersten vier Monaten nach dem Start gegenüber dem Vorjahr verdoppelt, nachdem er davor um rund ein Drittel gewachsen war. Der durchschnittliche Bestellwert stieg um rund 40 %.",
+      "Der neue Konfigurator ist deutlich einfacher zu bedienen, und Firmenkunden können ihre Boxen jetzt direkt im Shop bestellen statt per Mail.",
     img: "img/ooobox.jpg",
     url: "https://ooobox.de/products/konfigurator",
   },
