@@ -31,6 +31,7 @@
               <div class="card__panel-inner">
                 <dl class="steps">
                   <div><dt>Ausgangslage</dt><dd>${esc(p.situation)}</dd></div>
+                  ${p.analysis ? `<div><dt>Was ich herausgefunden habe</dt><dd>${esc(p.analysis)}</dd></div>` : ""}
                   <div><dt>Umsetzung</dt><dd>${esc(p.work)}</dd></div>
                   <div><dt>Ergebnis</dt><dd>${esc(p.result)}</dd></div>
                 </dl>

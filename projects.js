@@ -1,6 +1,7 @@
 // Projektdaten. Texte hier ändern, die Seite baut sich daraus auf.
 //
-// FEATURED: die drei ausführlichen Fallbeispiele (Ausgangslage, Umsetzung, Ergebnis)
+// FEATURED: die drei ausführlichen Fallbeispiele (Ausgangslage, Was ich herausgefunden habe, Umsetzung, Ergebnis)
+//   analysis ist optional
 // PROJECTS: die kompakte Liste darunter
 //   img: optionaler Screenshot aus img/, url: optionaler Link, status: Hinweis statt Link
 
@@ -31,27 +32,20 @@ window.FEATURED = [
     url: "https://luftballon-ballonshop.de/",
   },
   {
-    shop: "Visionz",
-    kind: "KI-Anwendung für den Vertrieb",
-    title: "Ein eigener Demo-Konfigurator in zwei Minuten",
+    shop: "Jülicher Genussladen",
+    kind: "Produktkonfigurator für Geschenkkörbe",
+    title: "Geschenkkörbe selbst zusammenstellen, nicht mehr nur für Firmen",
     situation:
-      "Unter einem Produktkonfigurator können sich viele Interessenten wenig vorstellen, solange sie keinen für ihr eigenes Produkt gesehen haben.",
+      "Individuelle Geschenkkörbe konnten nur Geschäftskunden anfragen, und zwar über ein Kontaktformular.",
     work:
-      "Ein Fragebogen in sechs Schritten. Aus den Antworten erzeugt eine KI einen individuellen Konfigurator in einem echten Demo-Shop.",
-    result: "Interessenten probieren ihren eigenen Konfigurator aus, bevor das erste Gespräch stattfindet.",
-    img: "img/visionz-ki.jpg",
-    url: "https://www.visionz.de/gratis-konfigurator",
+      "Aus den Anforderungen habe ich zuerst ein Mockup erstellt und danach den Konfigurator entwickelt. Kunden stellen ihren Korb in fünf Schritten zusammen, mit Altersprüfung bei Alkohol, Grußkarte und Versand an mehrere Adressen.",
+    result: "Seitdem stellen auch Privatkunden ihre Geschenkkörbe selbst im Shop zusammen.",
+    img: "img/jueli.jpg",
+    url: "https://genuss-laden.com/products/geschenkekonfigurator",
   },
 ];
 
 window.PROJECTS = [
-  {
-    shop: "Jülicher Genussladen",
-    kind: "Konfigurator",
-    text: "Geschenkkörbe in fünf Schritten zusammenstellen, mit Altersprüfung bei Alkohol, Grußkarte und Versand an mehrere Adressen.",
-    img: "img/jueli.jpg",
-    url: "https://genuss-laden.com/products/geschenkekonfigurator",
-  },
   {
     shop: "Elefantenholz",
     kind: "Konfigurator",
@@ -82,9 +76,16 @@ window.PROJECTS = [
   },
   {
     shop: "Vogelvilla",
-    kind: "Schnittstelle",
+    kind: "Prozessautomatisierung",
     text: "Bestellungen aus mehreren Verkaufskanälen werden über Billbee automatisch in eine Google-Tabelle für Logistik und Manufaktur übertragen.",
     status: "Läuft im Hintergrund",
+  },
+  {
+    shop: "Visionz",
+    kind: "KI-Anwendung",
+    text: "Ein Fragebogen in sechs Schritten, aus dessen Antworten eine KI einen individuellen Konfigurator in einem echten Demo-Shop erzeugt.",
+    img: "img/visionz-ki.jpg",
+    url: "https://www.visionz.de/gratis-konfigurator",
   },
   {
     shop: "28 Onlineshops",
